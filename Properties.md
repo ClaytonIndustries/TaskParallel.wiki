@@ -5,3 +5,11 @@ Gets the result value of the UnityTask - will be populated once the UnityTask co
 ``` C#
 unityTask.Result;
 ```
+
+## State
+
+Gets the current state of the UnityTask - indicating whether it is running or aborted etc
+
+``` C#
+unityTask.State;
+```
