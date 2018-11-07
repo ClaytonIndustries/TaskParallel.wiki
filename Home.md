@@ -2,6 +2,8 @@
 
 This wiki covers detailed information about Task Parallel and how to use it. The plugin is compatible with most platforms except WebGL
 
+<p>&#9733; us for easy access!</p>
+
 ## Gettings Started
 
 1. [Home](https://github.com/ClaytonIndustries/TaskParallel/wiki)
