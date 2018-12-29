@@ -4,7 +4,7 @@ This wiki covers detailed information about Task Parallel and how to use it. The
 
 <p>&#9733; us for easy access!</p>
 
-## Gettings Started
+## Getting Started
 
 1. [Home](https://github.com/ClaytonIndustries/TaskParallel/wiki)
 2. [Getting Started](https://github.com/ClaytonIndustries/TaskParallel/wiki/Getting-Started)
