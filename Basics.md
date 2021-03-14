@@ -104,7 +104,7 @@ var t2 = UnityTask.Run(() =>
 });
 UnityTask.WaitAll(t1, t2);
 ```
-If you don't want to block the calling thread then use `WhenAll` which raises a callback when all the supplied UnityTasks have completed
+If you don't want to block the calling thread then use `WhenAll` which raises a callback on the UI thread when all the supplied UnityTasks have completed
 ``` C#
 var t1 = UnityTask.Run(() =>
 {
