@@ -4,7 +4,7 @@ Add the namespace reference
 using CI.TaskParallel;
 ```
 
-## Creating UnityTasks
+## Creating and running UnityTasks
 
 ### Create a UnityTask that doesn't return a value
 
@@ -13,7 +13,9 @@ var unityTask = new UnityTask(() =>
 {
     // Do some work on a background thread
 });
-// This can be simplified to
+unityTask.Start();
+
+// This can be simplified using the static Run method
 var unityTask = UnityTask.Run(() =>
 {
     // Do some work on a background thread and then return a value
