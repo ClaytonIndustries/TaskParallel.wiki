@@ -83,13 +83,24 @@ UnityTask.Run(() =>
 
 ## Waiting for UnityTasks to complete
 
-Each UnityTask instance has a `wait()` function which will block the calling thread until it completes
+Each UnityTask instance has a `wait` function which will block the calling thread until it completes
 ``` C#
-
 var unityTask = UnityTask.Run(() =>
 {
     // Do some work on a background thread and then return a value
     return 0;
 });
 unityTask.Wait();
+```
+There is also a static `WaitAll` to wait for multiple UnityTasks
+``` C#
+var t1 = UnityTask.Run(() =>
+{
+    // Do some work on a background thread
+});
+var t2 = UnityTask.Run(() =>
+{
+    // Do some work on a background thread
+});
+UnityTask.WaitAll(t1, t2);
 ```
