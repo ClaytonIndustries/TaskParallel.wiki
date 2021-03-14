@@ -8,9 +8,9 @@ This wiki covers detailed information about Task Parallel and how to use it. The
 
 1. [Home](https://github.com/ClaytonIndustries/TaskParallel/wiki)
 2. [Getting Started](https://github.com/ClaytonIndustries/TaskParallel/wiki/Getting-Started)
-3. [Methods](https://github.com/ClaytonIndustries/TaskParallel/wiki/Methods)
-4. [Properties](https://github.com/ClaytonIndustries/TaskParallel/wiki/Properties)
-5. [Examples](https://github.com/ClaytonIndustries/TaskParallel/wiki/Examples)
+3. [Basic](https://github.com/ClaytonIndustries/TaskParallel/wiki/Basics)
+4. [Methods](https://github.com/ClaytonIndustries/TaskParallel/wiki/Methods)
+5. [Properties](https://github.com/ClaytonIndustries/TaskParallel/wiki/Properties)
 
 ## Questions & Issues
 
