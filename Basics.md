@@ -6,7 +6,7 @@ using CI.TaskParallel;
 
 ## Creating and running UnityTasks
 
-### Create a UnityTask that doesn't return a value
+### that don't return a value
 
 ``` C#
 var unityTask = new UnityTask(() =>
