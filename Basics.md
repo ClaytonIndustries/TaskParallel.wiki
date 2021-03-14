@@ -49,7 +49,7 @@ UnityTask.Run(() =>
 {
     // Do some work on a background thread and then return a value which will be passed to the continuation
     return 0;
-}).ContinueOnUIThread((r) =>
+}).ContinueOnUIThread(t =>
 {
     // Update a gameobject with the result of the previous UnityTask
     ResultText.text = "The result is: " + r.Result.ToString();
