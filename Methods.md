@@ -75,5 +75,16 @@ UnityTask.RunOnUIThread(() =>
 Blocks the current thread until all of the provided UnityTask objects have completed execution
 
 ``` C#
-UnityTask.WaitAll(unityTask1, unityTask2
+UnityTask.WaitAll(unityTask1, unityTask2);
+```
+
+## WhenAll
+
+Monitors the provided UnityTask objects and raises a callback on the UI thread when they have all completed
+
+``` C#
+UnityTask.WhenAll(() => 
+{
+    // Raised when unityTask1 and unityTask2 have completed
+}, unityTask1, unityTask2);
 ```
