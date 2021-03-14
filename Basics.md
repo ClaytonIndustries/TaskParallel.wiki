@@ -64,3 +64,19 @@ UnityTask.RunOnUIThread(() =>
     // Update a gameobject
 });
 ```
+
+## Chaining UnityTasks
+
+It's possible to chain multiple UnityTasks together with the result of the previous being passed to the next
+
+``` C#
+UnityTask.Run(() =>
+{
+    // Do some work on a background thread and then return a value
+    return 0;
+}).ContinueWith((t) =>
+{
+    // Do some more work on another background thread and then return a value
+    return t.Result + 1;
+});
+```
