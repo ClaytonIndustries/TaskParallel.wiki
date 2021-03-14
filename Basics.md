@@ -9,10 +9,16 @@ using CI.TaskParallel;
 ### Create a UnityTask that doesn't return a value
 
 ``` C#
-UnityTask unityTask = new UnityTask(() =>
+var unityTask = new UnityTask(() =>
 {
     // Do some work on a background thread
 });
+// This can be simplified to
+var unityTask = UnityTask.Run(() =>
+{
+    // Do some work on a background thread and then return a value
+    return 0;
+}); 
 ```
 
 ### Create a UnityTask that returns a value
