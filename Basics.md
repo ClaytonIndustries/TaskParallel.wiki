@@ -33,7 +33,7 @@ var unityTask = new UnityTask<int>(() =>
 unityTask.Start();
 
 // This can be simplified using the static Run method
-UnityTask.Run(() =>
+var unityTask = UnityTask.Run(() =>
 {
     // Do some work on a background thread and then return a value
     return 0;
@@ -79,4 +79,17 @@ UnityTask.Run(() =>
     // Do some more work on another background thread and then return a value
     return t.Result + 1;
 });
+```
+
+## Waiting for UnityTasks to complete
+
+Each UnityTask instance has a `wait()` function which will block the calling thread until it completes
+``` C#
+
+var unityTask = UnityTask.Run(() =>
+{
+    // Do some work on a background thread and then return a value
+    return 0;
+});
+unityTask.Wait();
 ```
