@@ -1,3 +1,9 @@
+Add the namespace reference
+
+``` C#
+using CI.TaskParallel;
+```
+
 ## Creating UnityTasks
 
 ### Create a UnityTask that doesn't return a value
