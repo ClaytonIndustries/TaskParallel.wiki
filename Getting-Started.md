@@ -1,9 +1,3 @@
-Add the namespace reference
-
-``` C#
-using CI.TaskParallel;
-```
-
 ## Initialise the plugin
 
 Initialises the dispatcher which is used to integrate with the UI thread - you only need to call this once when your application starts
