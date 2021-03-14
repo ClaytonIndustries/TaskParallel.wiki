@@ -18,8 +18,7 @@ unityTask.Start();
 // This can be simplified using the static Run method
 var unityTask = UnityTask.Run(() =>
 {
-    // Do some work on a background thread and then return a value
-    return 0;
+    // Do some work on a background thread
 }); 
 ```
 
