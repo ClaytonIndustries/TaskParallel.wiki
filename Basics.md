@@ -45,9 +45,9 @@ UnityTask.Run(() =>
 Unity gameobjects cannot be interacted with from background threads, so we must run code that interacts with them on the UI thread. A continuation can be used with takes the result of the previous UnityTask (if there was one) and then runs the following action on the UI thread
 
 ``` C#
-UnityTask<int> unityTask = new UnityTask<int>(() =>
+UnityTask.Run(() =>
 {
-    // Do some work on a background thread and then return a value
+    // Do some work on a background thread and then return a value which will be passed to the continuation
     return 0;
 }).ContinueOnUIThread((r) =>
 {
