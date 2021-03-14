@@ -6,7 +6,7 @@ using CI.TaskParallel;
 
 ## Creating and running UnityTasks
 
-### that don't return a value
+### That don't return a value
 
 ``` C#
 var unityTask = new UnityTask(() =>
@@ -22,19 +22,17 @@ var unityTask = UnityTask.Run(() =>
 }); 
 ```
 
-### Create a UnityTask that returns a value
+### That returns a value
 
 ``` C#
-UnityTask<int> unityTask = new UnityTask<int>(() =>
+var unityTask = new UnityTask<int>(() =>
 {
     // Do some work on a background thread and then return a value
     return 0;
 });
-```
+unityTask.Start();
 
-### The static Run method can be used to quickly create and run UnityTasks
-
-``` C#
+// This can be simplified using the static Run method
 UnityTask.Run(() =>
 {
     // Do some work on a background thread and then return a value
