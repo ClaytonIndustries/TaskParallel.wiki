@@ -14,4 +14,4 @@ This wiki covers detailed information about Task Parallel and how to use it. The
 
 ## Questions & Issues
 
-If you have any questions or need any help please contact us [here](https://claytoninds.com/#support). If you find an issue please open it here
+If you have any questions or need any help please contact us [here](https://claytoninds.com/contact-us/). If you find any bugs or have any improvement ideas please open an issue
