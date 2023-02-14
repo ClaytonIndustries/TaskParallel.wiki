@@ -56,7 +56,7 @@ UnityTask.Run(() =>
 }).ContinueOnUIThread(t =>
 {
     // Update a gameobject with the result of the previous UnityTask
-    ResultText.text = "The result is: " + r.Result.ToString();
+    ResultText.text = "The result is: " + t.Result.ToString();
 });
 ```
 
